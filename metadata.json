@@ -1,0 +1,26 @@
+{
+ "dataset_name": "aliyun_captcha_1000_corrected",
+ "total_samples": 1000,
+ "unique_backgrounds": 15,
+ "background_dimensions": [
+  300,
+  300
+ ],
+ "piece_dimensions": "variable (RGBA with alpha mask)",
+ "label_convention": "gap_left_edge_x (0-300)",
+ "label_sources": {
+  "KB_verified": 563,
+  "detectGap_heuristic": 437
+ },
+ "kb_source": "Pipo2Api/test/verified_affordance_dataset (207 samples, 145 unique bgs)",
+ "ground_truth_verification": "KB labels verified by real VerifyResult=true from Aliyun VerifyCaptchaV3",
+ "collection_date": "2026-12-19",
+ "collection_method": "browser-harness CDP drag from chat.z.ai signup flow",
+ "notes": [
+  "Aliyun reuses a small pool of backgrounds (~15 unique per scene)",
+  "10/15 unique bgs have KB-verified ground truth (pixel-perfect match)",
+  "5/15 unique bgs use detectGap heuristic (bright+edge convention)",
+  "Previous training used wrong label convention (darkness-based), model was 68px off",
+  "This dataset uses corrected labels aligned with verified KB ground truth"
+ ]
+}
